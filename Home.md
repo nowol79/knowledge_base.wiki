@@ -1,14 +1,6 @@
 # knowledge base 구축 프로젝트
 
 ### [[Language]]
-* c
-* [shell script](https://wiki.kldp.org/HOWTO//html/Adv-Bash-Scr-HOWTO/index.html)
-* perl
-* php
-* [apache 2.2](http://httpd.apache.org/docs/2.2/)
-* [javascript](http://www.w3schools.com/js/)
-* [jQuery](http://jquery.com/)
-* [html5](http://www.w3.org/TR/html5/)
 
 ### [[디버깅]]
 * [GDB](http://korea.gnu.org/manual/release/gdb/gdb.html)
