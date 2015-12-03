@@ -1,6 +1,6 @@
 # knowledge base 구축 프로젝트
 
-## Language
+### [[Language]]
 * c
 * [shell script](https://wiki.kldp.org/HOWTO//html/Adv-Bash-Scr-HOWTO/index.html)
 * perl
@@ -10,12 +10,12 @@
 * [jQuery](http://jquery.com/)
 * [html5](http://www.w3.org/TR/html5/)
 
-## 디버깅
+### [[디버깅]]
 * [GDB](http://korea.gnu.org/manual/release/gdb/gdb.html)
 * [valgrind](http://valgrind.org/docs/manual/quick-start.html)
 * [apache module debugin](http://httpd.apache.org/dev/debugging.html)
 
-## Network
+### [[Network]]
 * 네트워크 필수 관련지식
  * [3-way handshake](https://en.wikipedia.org/wiki/Transmission_Control_Protocol#Connection_establishment)
  * [TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol)
