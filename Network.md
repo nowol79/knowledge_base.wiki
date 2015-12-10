@@ -6,8 +6,8 @@
       - Timewait State
       - Linger-close
       - [apache-net-perf-tuning](http://httpd.apache.org/docs/2.4/en/misc/perf-tuning.html)
-* [HTTP 1.1(REC2616)](http://www.w3.org/Protocols/rfc2616/rfc2616.html)
-* HTTPS
+* [[HTTP]]-[REC2616](http://www.w3.org/Protocols/rfc2616/rfc2616.html)
+* [[HTTPS]]
 * SSL
 * IPv6
-* Browser Networking
+* [[Browser Networking]]
