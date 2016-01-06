@@ -51,6 +51,7 @@ var iframe = document.getElementById('menu');
 iframe.contentDocument.write(header_menu);
 ```
 example.com으로 접근하는 요청에 대해서 ```</head>``` 태그 뒤에 항상 ```<iframe>```이 들어가고, grafana.js에서 header_menu 마크업을 iframe body에 넣고, 메뉴 클릭 시 parent에 location이 바뀌도록 했다.
+초기 메뉴를 ```<div>```로 뺐었는데.. 메뉴에서 가지고 있는 knit.css 마크업이 하단 grafana페이지에도 영향을 줘서 전체 마크업이 충돌이 나는 경우가 있어서 iframe으로 분리시켜 버렸다. 
 
 github OAuth에서 response로 주는 X-Frame-Options 자체를 중간 proxy해서 제거할까도 생각했는데... 
 
