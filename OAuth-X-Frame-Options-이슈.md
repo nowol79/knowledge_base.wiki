@@ -1,6 +1,6 @@
 Enterprise GitHub OAuth 초기 Authorize application 인증 페이지가 X-Frame-Options:deny 설정이 되어 있어 iframe 페이지에서 호출이 불가능 하다. 
 
-[grafana](http://docs.grafana.org/installation/)를 github OAuth로 구현하는 과정에서 grafana 페이지를 iframe안에서 호출해야 할 이슈가 있었다. 상단 메뉴바에 따라 하단 iframe이 바뀌는 구조였어서.. 
+[grafana](http://docs.grafana.org/installation/)를 github OAuth로 로긴하도록 하는 과정에서 grafana 페이지를 iframe안에서 호출해야 할 이슈가 있었다. 상단 메뉴바에 따라 하단 iframe이 바뀌는 구조였어서.. 
 
 해결을 위해서 grafana 페이지 호출될 때 마다 상단에 static한 메뉴 마크업이 붙도록 apache에 [substitute_module](https://httpd.apache.org/docs/2.4/mod/mod_substitute.html)을 활용했습니다.
 
