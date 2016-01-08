@@ -1,0 +1,1 @@
+https://wiki.kldp.org/wiki.php/HowToBeAProgrammer
